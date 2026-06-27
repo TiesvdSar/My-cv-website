@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; media-src 'self'; object-src 'none';">
   <title>Ties van der Sar — Mechatronics Engineer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -16,9 +17,9 @@
     <div class="nav-container">
       <a href="#hero" class="nav-logo">TIES</a>
       <ul class="nav-links" id="nav-links">
-        <li><a href="#projects" onclick="closeNav()" data-en="Projects" data-nl="Projecten">Projects</a></li>
-        <li><a href="#education" onclick="closeNav()" data-en="Education" data-nl="Opleiding">Education</a></li>
-        <li><a href="#career" onclick="closeNav()" data-en="Career" data-nl="Ervaring">Career</a></li>
+        <li><a href="#projects" data-en="Projects" data-nl="Projecten">Projects</a></li>
+        <li><a href="#education" data-en="Education" data-nl="Opleiding">Education</a></li>
+        <li><a href="#career" data-en="Career" data-nl="Ervaring">Career</a></li>
       </ul>
       <div class="lang-toggle">
         <button class="lang-btn active" data-lang="en">EN</button>
@@ -26,11 +27,11 @@
         <button class="lang-btn" data-lang="nl">NL</button>
       </div>
       <div class="nav-social">
-        <a href="https://www.linkedin.com/in/ties-van-der-sar/" target="_blank" aria-label="LinkedIn">
-          <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/linkedin.svg" alt="LinkedIn">
+        <a href="https://www.linkedin.com/in/ties-van-der-sar/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <img src="images/linkedin.svg" alt="LinkedIn">
         </a>
-        <a href="https://github.com/TiesvdSar" target="_blank" aria-label="GitHub">
-          <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/github.svg" alt="GitHub">
+        <a href="https://github.com/TiesvdSar" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <img src="images/github.svg" alt="GitHub">
         </a>
       </div>
       <button class="nav-toggle" id="nav-toggle" aria-label="Toggle menu">&#9776;</button>
@@ -49,7 +50,7 @@
           and building management systems. Currently working as Hardware &amp; Software Engineer at
           <strong>ICT Group</strong>, following internships at Siemens Netherlands and Royal Houdijk.
         </p>
-        <p class="hero-bio t-nl" style="display:none">
+        <p class="hero-bio t-nl hidden">
           Mechatronica-ingenieur gespecialiseerd in industriële automatisering, hardware- &amp; softwareontwerp
           en gebouwbeheersystemen. Momenteel werkzaam als Hardware &amp; Software Engineer bij
           <strong>ICT Group</strong>, na stages bij Siemens Nederland en Royal Houdijk.
@@ -90,7 +91,7 @@
             <h3>Triumph Spitfire Mark IV</h3>
             <p class="t-en">Restoring a classic 1975 English sports car together with my friend Gijs.
                The car was in storage since 2010 and is now back on the road.</p>
-            <p class="t-nl" style="display:none">Restauratie van een klassieke Engelse sportwagen uit 1975 samen met mijn vriend Gijs.
+            <p class="t-nl hidden">Restauratie van een klassieke Engelse sportwagen uit 1975 samen met mijn vriend Gijs.
                De auto stond sinds 2010 in opslag en rijdt nu weer op de weg.</p>
             <a href="pages/spitfire_mark_IV.html" class="btn btn-primary btn-sm" data-en="Follow Progress &rarr;" data-nl="Volg de Voortgang &rarr;">Follow Progress &rarr;</a>
           </div>
@@ -101,8 +102,8 @@
             <span class="project-tag" data-en="Software &middot; Web" data-nl="Software &middot; Web">Software &middot; Web</span>
             <h3 data-en="Recipe Collection Website" data-nl="Recepten Website">Recipe Collection Website</h3>
             <p class="t-en">A personal recipe collection website with search, category/time/servings filters, and sharing via WhatsApp and email. Built with HTML, CSS, and JavaScript.</p>
-            <p class="t-nl" style="display:none">Een persoonlijke receptenwebsite met zoekfunctie, filters op categorie, bereidingstijd en personen, en delen via WhatsApp en e-mail. Gebouwd met HTML, CSS en JavaScript.</p>
-            <a href="https://recepten.tiesvandersar.nl" target="_blank" class="btn btn-primary btn-sm" data-en="View Website &rarr;" data-nl="Bekijk Website &rarr;">View Website &rarr;</a>
+            <p class="t-nl hidden">Een persoonlijke receptenwebsite met zoekfunctie, filters op categorie, bereidingstijd en personen, en delen via WhatsApp en e-mail. Gebouwd met HTML, CSS en JavaScript.</p>
+            <a href="https://recepten.tiesvandersar.nl" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" data-en="View Website &rarr;" data-nl="Bekijk Website &rarr;">View Website &rarr;</a>
           </div>
         </div>
 
@@ -112,9 +113,9 @@
             <h3 data-en="This Website" data-nl="Deze Website">This Website</h3>
             <p class="t-en">Built this portfolio from scratch using HTML, CSS, and JavaScript.
                Source code available on GitHub.</p>
-            <p class="t-nl" style="display:none">Dit portfolio gebouwd vanuit het niets met HTML, CSS en JavaScript.
+            <p class="t-nl hidden">Dit portfolio gebouwd vanuit het niets met HTML, CSS en JavaScript.
                Broncode beschikbaar op GitHub.</p>
-            <a href="https://github.com/TiesvdSar" target="_blank" class="btn btn-primary btn-sm" data-en="View on GitHub &rarr;" data-nl="Bekijk op GitHub &rarr;">View on GitHub &rarr;</a>
+            <a href="https://github.com/TiesvdSar" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" data-en="View on GitHub &rarr;" data-nl="Bekijk op GitHub &rarr;">View on GitHub &rarr;</a>
           </div>
         </div>
 
@@ -134,7 +135,7 @@
             <h3 data-en="Mechatronics &mdash; Bachelor of Engineering" data-nl="Mechatronica &mdash; Bachelor of Engineering">Mechatronics &mdash; Bachelor of Engineering</h3>
             <p class="timeline-org">The Hague University of Applied Sciences</p>
             <p class="t-en">Mechatronics, Robotics, and Automation Engineering.</p>
-            <p class="t-nl" style="display:none">Mechatronica, Robotica en Automatiseringstechniek.</p>
+            <p class="t-nl hidden">Mechatronica, Robotica en Automatiseringstechniek.</p>
           </div>
         </div>
 
@@ -144,8 +145,8 @@
             <h3>CS50's Introduction to Artificial Intelligence with Python</h3>
             <p class="timeline-org">Harvard University</p>
             <p class="t-en">Core principles of AI and how to develop AI programs using Python.</p>
-            <p class="t-nl" style="display:none">Kernprincipes van AI en het ontwikkelen van AI-programma's met Python.</p>
-            <a href="images/CS50AI.pdf" target="_blank" class="cert-link" data-en="View Certificate &nearr;" data-nl="Bekijk Certificaat &nearr;">View Certificate &nearr;</a>
+            <p class="t-nl hidden">Kernprincipes van AI en het ontwikkelen van AI-programma's met Python.</p>
+            <a href="images/CS50AI.pdf" target="_blank" rel="noopener noreferrer" class="cert-link" data-en="View Certificate &nearr;" data-nl="Bekijk Certificaat &nearr;">View Certificate &nearr;</a>
           </div>
         </div>
 
@@ -155,8 +156,8 @@
             <h3>CS50's Introduction to Cybersecurity</h3>
             <p class="timeline-org">Harvard University</p>
             <p class="t-en">Fundamentals of cybersecurity &mdash; how threats arise and how to prevent them.</p>
-            <p class="t-nl" style="display:none">Basisprincipes van cybersecurity &mdash; hoe bedreigingen ontstaan en hoe ze te voorkomen.</p>
-            <a href="images/CS50's cybersecurity.pdf" target="_blank" class="cert-link" data-en="View Certificate &nearr;" data-nl="Bekijk Certificaat &nearr;">View Certificate &nearr;</a>
+            <p class="t-nl hidden">Basisprincipes van cybersecurity &mdash; hoe bedreigingen ontstaan en hoe ze te voorkomen.</p>
+            <a href="images/CS50's cybersecurity.pdf" target="_blank" rel="noopener noreferrer" class="cert-link" data-en="View Certificate &nearr;" data-nl="Bekijk Certificaat &nearr;">View Certificate &nearr;</a>
           </div>
         </div>
 
@@ -166,7 +167,7 @@
             <h3 data-en="Minor: Smart Manufacturing &amp; Robotics" data-nl="Minor: Smart Manufacturing &amp; Robotics">Minor: Smart Manufacturing &amp; Robotics</h3>
             <p class="timeline-org">The Hague University of Applied Sciences</p>
             <p class="t-en">Two industry projects using robotic arms, in collaboration with real companies.</p>
-            <p class="t-nl" style="display:none">Twee bedrijfsprojecten met robotarmen, in samenwerking met echte bedrijven.</p>
+            <p class="t-nl hidden">Twee bedrijfsprojecten met robotarmen, in samenwerking met echte bedrijven.</p>
             <div class="video-row">
               <video controls poster="images/gabmeasurement-tumbnail.jpg">
                 <source src="videos/Gap measurement _ AV Flexologic.mp4" type="video/mp4">
@@ -185,7 +186,7 @@
           <div class="timeline-content">
             <h3>VCA V.O.L.</h3>
             <p class="timeline-org">Royal PBNA</p>
-            <a href="images/VCA-vol.pdf" target="_blank" class="cert-link" data-en="View Certificate &nearr;" data-nl="Bekijk Certificaat &nearr;">View Certificate &nearr;</a>
+            <a href="images/VCA-vol.pdf" target="_blank" rel="noopener noreferrer" class="cert-link" data-en="View Certificate &nearr;" data-nl="Bekijk Certificaat &nearr;">View Certificate &nearr;</a>
           </div>
         </div>
 
@@ -195,7 +196,7 @@
             <h3 data-en="HAVO &mdash; Nature &amp; Health / Nature &amp; Technology" data-nl="HAVO &mdash; Natuur &amp; Gezondheid / Natuur &amp; Techniek">HAVO &mdash; Nature &amp; Health / Nature &amp; Technology</h3>
             <p class="timeline-org">Wolfert Lyceum</p>
             <p class="t-en">Focus on business administration, with Mathematics D as an additional subject.</p>
-            <p class="t-nl" style="display:none">Focus op bedrijfsadministratie, met Wiskunde D als extra vak.</p>
+            <p class="t-nl hidden">Focus op bedrijfsadministratie, met Wiskunde D als extra vak.</p>
           </div>
         </div>
 
@@ -213,10 +214,10 @@
           <div class="timeline-date">Dec 2025 &ndash; Present</div>
           <div class="timeline-content">
             <h3 data-en="Hardware &amp; Software Engineer" data-nl="Hardware &amp; Software Engineer">Hardware &amp; Software Engineer</h3>
-            <p class="timeline-org"><a href="https://www.ict.eu/" target="_blank">ICT Group</a></p>
+            <p class="timeline-org"><a href="https://www.ict.eu/" target="_blank" rel="noopener noreferrer">ICT Group</a></p>
             <p class="t-en">Working in industrial automation, serving high-profile clients including Petrogas, Cargill, ESA, and Mammoet.
               My role spans the full project lifecycle — from consulting with clients to understand their operational needs, to designing hardware and software solutions, building simulations, and implementing systems on-site.</p>
-            <p class="t-nl" style="display:none">Werkzaam in industriële automatisering voor toonaangevende klanten zoals Petrogas, Cargill, ESA en Mammoet.
+            <p class="t-nl hidden">Werkzaam in industriële automatisering voor toonaangevende klanten zoals Petrogas, Cargill, ESA en Mammoet.
               Mijn rol beslaat de volledige projectlevenscyclus — van klantadvies over operationele behoeften tot het ontwerpen van hardware- en softwareoplossingen, het bouwen van simulaties en de implementatie ter plaatse.</p>
           </div>
         </div>
@@ -225,11 +226,11 @@
           <div class="timeline-date">May 2025 &ndash; Oct 2025</div>
           <div class="timeline-content">
             <h3 data-en="Graduation Internship" data-nl="Afstudeerstage">Graduation Internship</h3>
-            <p class="timeline-org"><a href="https://www.siemens.com/nl/nl.html" target="_blank">Siemens Netherlands</a></p>
+            <p class="timeline-org"><a href="https://www.siemens.com/nl/nl.html" target="_blank" rel="noopener noreferrer">Siemens Netherlands</a></p>
             <p class="t-en">Developed a commercial demo of Desigo Optic — Siemens' building management platform.
               Researched customer expectations of the platform, then designed and built a reusable template enabling customers to configure their buildings faster and more efficiently.
               Every design decision was future-proofed for scalability and adaptability.</p>
-            <p class="t-nl" style="display:none">Ontwikkelde een commerciële demo van Desigo Optic — het gebouwbeheersplatform van Siemens.
+            <p class="t-nl hidden">Ontwikkelde een commerciële demo van Desigo Optic — het gebouwbeheersplatform van Siemens.
               Onderzocht klantverwachtingen en ontwierp een herbruikbaar sjabloon waarmee klanten hun gebouwen sneller en efficiënter kunnen configureren.
               Elke ontwerpbeslissing was toekomstbestendig voor schaalbaarheid en aanpasbaarheid.</p>
           </div>
@@ -239,11 +240,11 @@
           <div class="timeline-date">Feb 2025 &ndash; Apr 2025</div>
           <div class="timeline-content">
             <h3 data-en="Internship &mdash; HVAC Engineering" data-nl="Stage &mdash; HVAC-techniek">Internship &mdash; HVAC Engineering</h3>
-            <p class="timeline-org"><a href="https://www.siemens.com/nl/nl.html" target="_blank">Siemens Netherlands</a></p>
+            <p class="timeline-org"><a href="https://www.siemens.com/nl/nl.html" target="_blank" rel="noopener noreferrer">Siemens Netherlands</a></p>
             <p class="t-en">Immersed myself in HVAC technology, building a thorough understanding of its principles and applications.
               Designed and realized a working HVAC system from the ground up.
               As the capstone, developed a simulation of a multi-building complex that served as the foundation for my graduation project.</p>
-            <p class="t-nl" style="display:none">Verdiept in HVAC-technologie en een grondige kennis opgebouwd van de principes en toepassingen.
+            <p class="t-nl hidden">Verdiept in HVAC-technologie en een grondige kennis opgebouwd van de principes en toepassingen.
               Een werkend HVAC-systeem ontworpen en gerealiseerd van de grond af.
               Als eindopdracht een simulatie ontwikkeld van een gebouwencomplex, die als basis diende voor het afstudeerproject.</p>
           </div>
@@ -253,7 +254,7 @@
           <div class="timeline-date">Sep 2024 &ndash; Feb 2025</div>
           <div class="timeline-content">
             <h3 data-en="Student Employee" data-nl="Studentmedewerker">Student Employee</h3>
-            <p class="timeline-org"><a href="https://www.siemens.com/nl/nl.html" target="_blank">Siemens Netherlands</a></p>
+            <p class="timeline-org"><a href="https://www.siemens.com/nl/nl.html" target="_blank" rel="noopener noreferrer">Siemens Netherlands</a></p>
           </div>
         </div>
 
@@ -261,11 +262,11 @@
           <div class="timeline-date">Feb 2024 &ndash; Aug 2024</div>
           <div class="timeline-content">
             <h3 data-en="Internship &mdash; Hardware &amp; Software Engineer" data-nl="Stage &mdash; Hardware &amp; Software Engineer">Internship &mdash; Hardware &amp; Software Engineer</h3>
-            <p class="timeline-org"><a href="https://www.houdijk.com/" target="_blank">Royal Houdijk</a></p>
+            <p class="timeline-org"><a href="https://www.houdijk.com/" target="_blank" rel="noopener noreferrer">Royal Houdijk</a></p>
             <p class="t-en">Analyzed an existing operational system to identify cost-saving opportunities.
               Conducted a technical and financial analysis, then took full ownership of the implementation —
               designing, testing, and deploying the solution from concept to production, ultimately achieving a 30% cost reduction.</p>
-            <p class="t-nl" style="display:none">Een bestaand operationeel systeem geanalyseerd om kostenbesparing­smogelijkheden te identificeren.
+            <p class="t-nl hidden">Een bestaand operationeel systeem geanalyseerd om kostenbesparing­smogelijkheden te identificeren.
               Technische en financiële analyse uitgevoerd, waarna volledige verantwoordelijkheid genomen voor de implementatie —
               van ontwerp en testen tot productie-inzet, met uiteindelijk een kostenbesparing van 30%.</p>
           </div>
@@ -275,11 +276,11 @@
           <div class="timeline-date">Feb 2023 &ndash; Oct 2023</div>
           <div class="timeline-content">
             <h3 data-en="Treasurer &mdash; Terrain Praesidium" data-nl="Penningmeester &mdash; Terrein Preasidium">Treasurer &mdash; Terrain Praesidium</h3>
-            <p class="timeline-org"><a href="https://excitatie.nl/" target="_blank">K.S.V. Sanctus Virgilius</a></p>
+            <p class="timeline-org"><a href="https://excitatie.nl/" target="_blank" rel="noopener noreferrer">K.S.V. Sanctus Virgilius</a></p>
             <p class="t-en">Managed the full budget of an 8-day festival for the 25th Lustrum of K.S.V. Sanctus Virgilius,
               with 40,000 tickets sold across 7 days. Also led the entire build-up crew and held
               end-to-end operational responsibility during the festival.</p>
-            <p class="t-nl" style="display:none">Beheerde het volledige budget van een 8-daags festival voor het 25e Lustrum van K.S.V. Sanctus Virgilius,
+            <p class="t-nl hidden">Beheerde het volledige budget van een 8-daags festival voor het 25e Lustrum van K.S.V. Sanctus Virgilius,
               met 40.000 verkochte tickets over 7 dagen. Leidde ook de gehele opbouwploeg en had
               eind-tot-eind operationele verantwoordelijkheid tijdens het festival.</p>
           </div>
@@ -289,9 +290,9 @@
           <div class="timeline-date">Jul 2022 &ndash; Jan 2023</div>
           <div class="timeline-content">
             <h3 data-en="Medical Assistant" data-nl="Medisch Assistent">Medical Assistant</h3>
-            <p class="timeline-org"><a href="https://www.maasstadziekenhuis.nl/" target="_blank">Maasstad Hospital</a></p>
+            <p class="timeline-org"><a href="https://www.maasstadziekenhuis.nl/" target="_blank" rel="noopener noreferrer">Maasstad Hospital</a></p>
             <p class="t-en">Worked as desk clerk across multiple departments and assisted with basic patient procedures.</p>
-            <p class="t-nl" style="display:none">Werkte als baliemedewerker op verschillende afdelingen en assisteerde bij eenvoudige patiëntenprocedures.</p>
+            <p class="t-nl hidden">Werkte als baliemedewerker op verschillende afdelingen en assisteerde bij eenvoudige patiëntenprocedures.</p>
           </div>
         </div>
 
@@ -299,9 +300,9 @@
           <div class="timeline-date">Jun 2019 &ndash; Aug 2022</div>
           <div class="timeline-content">
             <h3 data-en="Part-time Employee" data-nl="Parttime Medewerker">Part-time Employee</h3>
-            <p class="timeline-org"><a href="https://duijvestijntomaten.nl/" target="_blank">Duijvestijn Tomaten</a></p>
+            <p class="timeline-org"><a href="https://duijvestijntomaten.nl/" target="_blank" rel="noopener noreferrer">Duijvestijn Tomaten</a></p>
             <p class="t-en">Worked in various roles at a tomato greenhouse over 3 years.</p>
-            <p class="t-nl" style="display:none">Werkzaam in verschillende functies bij een tomatenkwekerij gedurende 3 jaar.</p>
+            <p class="t-nl hidden">Werkzaam in verschillende functies bij een tomatenkwekerij gedurende 3 jaar.</p>
           </div>
         </div>
 
@@ -309,9 +310,9 @@
           <div class="timeline-date">Jun 2021 &ndash; Aug 2021</div>
           <div class="timeline-content">
             <h3 data-en="Repair Assistant" data-nl="Assistent Reparatie">Repair Assistant</h3>
-            <p class="timeline-org"><a href="https://gamingsupport.com/" target="_blank">Gaming Support</a></p>
+            <p class="timeline-org"><a href="https://gamingsupport.com/" target="_blank" rel="noopener noreferrer">Gaming Support</a></p>
             <p class="t-en">Repaired and installed slot machines and other casino gaming equipment.</p>
-            <p class="t-nl" style="display:none">Repareerde en installeerde gokkasten en ander casinomateriaal.</p>
+            <p class="t-nl hidden">Repareerde en installeerde gokkasten en ander casinomateriaal.</p>
           </div>
         </div>
 
@@ -325,11 +326,11 @@
       <p class="footer-name">Ties van der Sar</p>
       <p class="footer-sub" data-en="Mechatronics Engineer &middot; The Hague, Netherlands" data-nl="Mechatronica-ingenieur &middot; Den Haag, Nederland">Mechatronics Engineer &middot; The Hague, Netherlands</p>
       <div class="footer-social">
-        <a href="https://www.linkedin.com/in/ties-van-der-sar/" target="_blank" aria-label="LinkedIn">
-          <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/linkedin.svg" alt="LinkedIn">
+        <a href="https://www.linkedin.com/in/ties-van-der-sar/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <img src="images/linkedin.svg" alt="LinkedIn">
         </a>
-        <a href="https://github.com/TiesvdSar" target="_blank" aria-label="GitHub">
-          <img src="https://cdn.jsdelivr.net/gh/simple-icons/simple-icons/icons/github.svg" alt="GitHub">
+        <a href="https://github.com/TiesvdSar" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <img src="images/github.svg" alt="GitHub">
         </a>
       </div>
     </div>

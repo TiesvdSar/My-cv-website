@@ -10,6 +10,10 @@ function closeNav() {
   navLinks.classList.remove('open');
 }
 
+document.querySelectorAll('.nav-links a').forEach(link => {
+  link.addEventListener('click', closeNav);
+});
+
 // ── Active nav link on scroll ──────────────────────
 const sections = document.querySelectorAll('section[id]');
 const links    = document.querySelectorAll('.nav-links a');
@@ -45,10 +49,10 @@ function setLanguage(lang) {
 
   // Toggle .t-en / .t-nl paragraph pairs
   document.querySelectorAll('.t-en').forEach(el => {
-    el.style.display = lang === 'nl' ? 'none' : '';
+    el.classList.toggle('hidden', lang === 'nl');
   });
   document.querySelectorAll('.t-nl').forEach(el => {
-    el.style.display = lang === 'nl' ? '' : 'none';
+    el.classList.toggle('hidden', lang !== 'nl');
   });
 
   // Update active lang button
